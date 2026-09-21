@@ -1,0 +1,550 @@
+/* ========================================
+   MAIN PAGE
+======================================== */
+
+.farmer-orders-page {
+  min-height: 100vh;
+  background: #f5f8f5;
+  color: #243b2a;
+}
+
+/* ========================================
+   NAVBAR
+======================================== */
+
+.farmer-orders-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+  background: white;
+  border-bottom: 1px solid #e2ebe3;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.farmer-orders-logo {
+  color: #237a3b;
+  font-size: 25px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.farmer-orders-logo span {
+  color: #1d4d2b;
+}
+
+.farmer-orders-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.farmer-orders-nav-links a {
+  color: #526457;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.farmer-orders-nav-links a:hover,
+.farmer-orders-nav-links a.active {
+  color: #258044;
+}
+
+.farmer-orders-logout {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  background: #eaf5ec;
+  color: #237a3b;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.farmer-orders-logout:hover {
+  background: #237a3b;
+  color: white;
+}
+
+/* ========================================
+   PAGE HEADER
+======================================== */
+
+.farmer-orders-header {
+  padding: 45px 7% 35px;
+  background: linear-gradient(135deg, #e8f6e9, #f7fbf6);
+}
+
+.farmer-orders-header span {
+  color: #32804a;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.farmer-orders-header h1 {
+  margin: 12px 0;
+  color: #1c4728;
+  font-size: 38px;
+}
+
+.farmer-orders-header p {
+  max-width: 600px;
+  color: #637366;
+  font-size: 15px;
+}
+
+/* ========================================
+   MAIN CONTAINER
+======================================== */
+
+.farmer-orders-container {
+  width: 86%;
+  max-width: 1400px;
+  margin: 30px auto;
+}
+
+/* ========================================
+   SUMMARY
+======================================== */
+
+.farmer-orders-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) auto;
+  gap: 18px;
+  align-items: stretch;
+  margin-bottom: 30px;
+}
+
+.farmer-order-stat {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #e2ebe3;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(40, 80, 45, 0.04);
+}
+
+.farmer-order-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #eaf6eb;
+  font-size: 23px;
+}
+
+.farmer-order-stat span {
+  display: block;
+  margin-bottom: 5px;
+  color: #829083;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.farmer-order-stat strong {
+  color: #234d2d;
+  font-size: 25px;
+}
+
+.farmer-orders-refresh {
+  padding: 0 22px;
+  border: 1px solid #2d8647;
+  border-radius: 12px;
+  background: white;
+  color: #237a3b;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.farmer-orders-refresh:hover {
+  background: #237a3b;
+  color: white;
+}
+
+/* ========================================
+   MESSAGE
+======================================== */
+
+.farmer-orders-message {
+  padding: 70px 20px;
+  border: 1px solid #e2ebe3;
+  border-radius: 18px;
+  background: white;
+  text-align: center;
+}
+
+.farmer-orders-message > div {
+  font-size: 50px;
+}
+
+.farmer-orders-message h2 {
+  margin: 15px 0 8px;
+  color: #274e31;
+}
+
+.farmer-orders-message p {
+  color: #778579;
+}
+
+.farmer-orders-product-link {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  background: #278143;
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* ========================================
+   ORDER CARD
+======================================== */
+
+.farmer-orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.farmer-order-card {
+  overflow: hidden;
+  border: 1px solid #e0e9e1;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 5px 20px rgba(38, 77, 44, 0.05);
+}
+
+/* ========================================
+   ORDER HEADER
+======================================== */
+
+.farmer-order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 25px;
+  border-bottom: 1px solid #edf1ed;
+  background: #fbfdfb;
+}
+
+.farmer-order-header span:not(.farmer-order-status) {
+  display: block;
+  margin-bottom: 6px;
+  color: #879389;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.farmer-order-header strong {
+  color: #294e32;
+  font-size: 14px;
+}
+
+/* ========================================
+   STATUS
+======================================== */
+
+.farmer-order-status {
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.farmer-order-status.active {
+  background: #fff4d9;
+  color: #a56b00;
+}
+
+.farmer-order-status.delivered {
+  background: #e2f6e7;
+  color: #24753b;
+}
+
+.farmer-order-status.cancelled {
+  background: #fde8e8;
+  color: #b33b3b;
+}
+
+/* ========================================
+   CUSTOMER INFO
+======================================== */
+
+.farmer-customer-info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 22px 25px;
+  border-bottom: 1px solid #edf1ed;
+}
+
+.farmer-customer-info span,
+.farmer-delivery-info span {
+  display: block;
+  margin-bottom: 8px;
+  color: #819080;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.farmer-customer-info strong {
+  color: #395541;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+/* ========================================
+   PRODUCTS
+======================================== */
+
+.farmer-ordered-products {
+  padding: 25px;
+}
+
+.farmer-ordered-products h3 {
+  margin: 0 0 18px;
+  color: #294e32;
+  font-size: 17px;
+}
+
+.farmer-ordered-product {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 15px 0;
+  border-bottom: 1px solid #edf1ed;
+}
+
+.farmer-ordered-product:last-child {
+  border-bottom: none;
+}
+
+.farmer-ordered-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 105px;
+  height: 105px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border: 1px solid #d6eadb;
+  border-radius: 12px;
+  background: #edf8f0;
+}
+
+.farmer-ordered-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.farmer-image-placeholder {
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: #edf8f0;
+  font-size: 35px;
+}
+
+.farmer-ordered-details {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.farmer-ordered-details strong {
+  color: #2e5037;
+  font-size: 15px;
+}
+
+.farmer-ordered-details span {
+  color: #879389;
+  font-size: 13px;
+}
+
+.farmer-ordered-product > strong {
+  color: #26743c;
+  font-size: 15px;
+}
+
+/* ========================================
+   DELIVERY INFO
+======================================== */
+
+.farmer-delivery-info {
+  padding: 20px 25px;
+  border-top: 1px solid #edf1ed;
+  border-bottom: 1px solid #edf1ed;
+  background: #fbfdfb;
+}
+
+.farmer-delivery-info p {
+  margin: 0;
+  color: #526457;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* ========================================
+   ORDER FOOTER
+======================================== */
+
+.farmer-order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 25px;
+}
+
+.farmer-order-total {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.farmer-order-total span {
+  color: #879389;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.farmer-order-total strong {
+  color: #1d6934;
+  font-size: 25px;
+}
+
+.farmer-status-control {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.farmer-status-control label {
+  color: #687b6c;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.farmer-status-control select {
+  min-width: 170px;
+  padding: 11px 12px;
+  border: 1px solid #cfe0d1;
+  border-radius: 8px;
+  outline: none;
+  background: white;
+  color: #34563d;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.farmer-status-control select:focus {
+  border-color: #32834a;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1000px) {
+  .farmer-orders-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .farmer-orders-refresh {
+    min-height: 55px;
+  }
+}
+
+@media (max-width: 768px) {
+  .farmer-orders-navbar {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .farmer-orders-nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .farmer-orders-header {
+    padding: 35px 6%;
+  }
+
+  .farmer-orders-header h1 {
+    font-size: 30px;
+  }
+
+  .farmer-orders-container {
+    width: 92%;
+  }
+
+  .farmer-orders-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .farmer-order-header {
+    flex-wrap: wrap;
+    padding: 18px;
+  }
+
+  .farmer-customer-info {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .farmer-ordered-products {
+    padding: 20px;
+  }
+
+  .farmer-order-footer {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 20px;
+  }
+
+  .farmer-status-control {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .farmer-status-control select {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .farmer-ordered-product {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .farmer-ordered-image {
+    width: 85px;
+    height: 85px;
+  }
+
+  .farmer-ordered-product > strong {
+    margin-left: 103px;
+  }
+
+  .farmer-order-header strong {
+    font-size: 12px;
+  }
+}

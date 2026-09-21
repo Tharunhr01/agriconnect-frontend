@@ -1,0 +1,204 @@
+.login-selection-page {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+
+  box-sizing: border-box;
+
+  background: linear-gradient(
+    135deg,
+    #e8f5e9,
+    #ffffff
+  );
+}
+
+.login-selection-box {
+  width: 100%;
+  max-width: 520px;
+
+  padding: 45px;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border-radius: 22px;
+
+  box-shadow:
+    0 15px 45px rgba(0, 0, 0, 0.10);
+
+  text-align: center;
+}
+
+.login-selection-logo {
+  width: 75px;
+  height: 75px;
+
+  margin: 0 auto 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+
+  background: #e8f5e9;
+
+  font-size: 38px;
+}
+
+.login-selection-box h1 {
+  margin: 0;
+
+  color: #18321f;
+
+  font-size: 28px;
+}
+
+.login-selection-subtitle {
+  margin: 12px 0 30px;
+
+  color: #6b766d;
+
+  font-size: 15px;
+}
+
+/* Account buttons */
+
+.account-button {
+  width: 100%;
+
+  min-height: 85px;
+
+  margin-bottom: 16px;
+
+  padding: 15px 18px;
+
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+
+  background: #ffffff;
+
+  border: 1px solid #dce7dd;
+
+  border-radius: 14px;
+
+  text-decoration: none;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.account-button:hover {
+  border-color: #287e3e;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 8px 20px rgba(40, 126, 62, 0.12);
+}
+
+/* Icon */
+
+.account-icon {
+  width: 55px;
+  height: 55px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 12px;
+
+  background: #eaf7ec;
+
+  font-size: 28px;
+}
+
+/* Text */
+
+.account-text {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 5px;
+}
+
+.account-text strong {
+  color: #18321f;
+
+  font-size: 17px;
+}
+
+.account-text small {
+  color: #718076;
+
+  font-size: 13px;
+}
+
+/* Arrow */
+
+.account-arrow {
+  color: #287e3e;
+
+  font-size: 25px;
+
+  font-weight: bold;
+}
+
+/* Back */
+
+.back-home {
+  display: inline-block;
+
+  margin-top: 15px;
+
+  color: #287e3e;
+
+  font-size: 14px;
+
+  text-decoration: none;
+}
+
+.back-home:hover {
+  text-decoration: underline;
+}
+
+/* Mobile */
+
+@media (max-width: 550px) {
+
+  .login-selection-box {
+    padding: 30px 20px;
+  }
+
+  .login-selection-box h1 {
+    font-size: 24px;
+  }
+
+  .account-button {
+    padding: 12px;
+  }
+
+  .account-icon {
+    width: 48px;
+    height: 48px;
+
+    font-size: 24px;
+  }
+}

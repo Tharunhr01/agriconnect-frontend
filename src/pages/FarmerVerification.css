@@ -1,0 +1,819 @@
+/* =====================================================
+   AGRICONNECT - FARMER VERIFICATION
+   ===================================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+.verification-page {
+  min-height: 100vh;
+  background: #f4f8f5;
+  color: #1f2937;
+}
+
+/* =====================================================
+   NAVBAR
+   ===================================================== */
+
+.verification-navbar {
+  min-height: 72px;
+  padding: 0 6%;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.verification-logo {
+  text-decoration: none;
+  color: #166534;
+
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.verification-logo span {
+  color: #65a30d;
+}
+
+.verification-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.verification-nav-links a {
+  color: #4b5563;
+  text-decoration: none;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: 0.2s ease;
+}
+
+.verification-nav-links a:hover {
+  color: #15803d;
+}
+
+.verification-nav-links a.active {
+  color: #15803d;
+}
+
+.verification-nav-links button {
+  border: none;
+  background: #dc2626;
+  color: white;
+
+  padding: 10px 18px;
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.verification-nav-links button:hover {
+  background: #b91c1c;
+}
+
+/* =====================================================
+   HEADER
+   ===================================================== */
+
+.verification-header {
+  padding: 55px 20px 45px;
+  text-align: center;
+
+  background: linear-gradient(
+    135deg,
+    #166534,
+    #15803d
+  );
+
+  color: white;
+}
+
+.verification-header span {
+  display: inline-block;
+
+  padding: 7px 14px;
+  border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.14);
+
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.verification-header h1 {
+  margin: 15px 0 10px;
+
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.verification-header p {
+  margin: 0;
+
+  font-size: 16px;
+  color: #dcfce7;
+}
+
+/* =====================================================
+   MAIN CONTAINER
+   ===================================================== */
+
+.verification-container {
+  width: min(1100px, 92%);
+  margin: 35px auto 60px;
+}
+
+/* =====================================================
+   NOTICE
+   ===================================================== */
+
+.verification-notice {
+  margin-bottom: 25px;
+  padding: 18px 20px;
+
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-left: 5px solid #f59e0b;
+
+  border-radius: 12px;
+}
+
+.verification-notice strong {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #92400e;
+  font-size: 15px;
+}
+
+.verification-notice p {
+  margin: 0;
+
+  color: #78350f;
+
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* =====================================================
+   SUCCESS / ERROR
+   ===================================================== */
+
+.verification-success,
+.verification-error {
+  margin-bottom: 22px;
+  padding: 15px 18px;
+
+  border-radius: 10px;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.verification-success {
+  background: #ecfdf5;
+  border: 1px solid #86efac;
+  color: #166534;
+}
+
+.verification-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+}
+
+/* =====================================================
+   CARD
+   ===================================================== */
+
+.verification-card {
+  margin-bottom: 25px;
+  padding: 28px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.verification-card-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+
+  margin-bottom: 25px;
+  padding-bottom: 18px;
+
+  border-bottom: 1px solid #edf0ed;
+}
+
+.verification-card-heading > span {
+  width: 46px;
+  height: 46px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #ecfdf5;
+  border-radius: 12px;
+
+  font-size: 23px;
+}
+
+.verification-card-heading h2 {
+  margin: 2px 0 5px;
+
+  color: #14532d;
+
+  font-size: 21px;
+  font-weight: 750;
+}
+
+.verification-card-heading p {
+  margin: 0;
+
+  color: #6b7280;
+
+  font-size: 13px;
+}
+
+/* =====================================================
+   GRID
+   ===================================================== */
+
+.verification-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* =====================================================
+   FORM FIELD
+   ===================================================== */
+
+.verification-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.verification-field label {
+  color: #374151;
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.verification-field input,
+.verification-field textarea {
+  width: 100%;
+
+  padding: 12px 14px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 9px;
+
+  background: #ffffff;
+  color: #111827;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  outline: none;
+
+  transition: 0.2s ease;
+}
+
+.verification-field input {
+  min-height: 46px;
+}
+
+.verification-field textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.verification-field input:focus,
+.verification-field textarea:focus {
+  border-color: #22c55e;
+
+  box-shadow:
+    0 0 0 3px rgba(34, 197, 94, 0.12);
+}
+
+.verification-field input:read-only {
+  background: #f3f4f6;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+.verification-field input::placeholder,
+.verification-field textarea::placeholder {
+  color: #9ca3af;
+}
+
+.verification-field small {
+  color: #6b7280;
+
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* =====================================================
+   GOVERNMENT RECORD CARD
+   ===================================================== */
+
+.government-record-card {
+  border-top: 4px solid #15803d;
+}
+
+.government-record-info {
+  margin-bottom: 22px;
+  padding: 15px 17px;
+
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 10px;
+}
+
+.government-record-info p {
+  margin: 0;
+
+  color: #166534;
+
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* =====================================================
+   CROP INPUT
+   ===================================================== */
+
+.crop-input-row {
+  display: grid;
+  grid-template-columns: 1.2fr 0.6fr 1fr auto;
+  gap: 12px;
+  align-items: center;
+}
+
+.crop-input-row input {
+  width: 100%;
+
+  min-height: 45px;
+  padding: 11px 13px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 9px;
+
+  outline: none;
+
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.crop-input-row input:focus {
+  border-color: #22c55e;
+
+  box-shadow:
+    0 0 0 3px rgba(34, 197, 94, 0.1);
+}
+
+.crop-input-row button {
+  min-height: 45px;
+
+  padding: 0 17px;
+
+  border: none;
+  border-radius: 9px;
+
+  background: #15803d;
+  color: white;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+  white-space: nowrap;
+
+  transition: 0.2s ease;
+}
+
+.crop-input-row button:hover {
+  background: #166534;
+}
+
+/* =====================================================
+   CROP LIST
+   ===================================================== */
+
+.crop-list {
+  margin-top: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.crop-item {
+  padding: 14px 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  background: #f8faf8;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.crop-item > div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.crop-item strong {
+  color: #14532d;
+
+  font-size: 14px;
+}
+
+.crop-item span {
+  color: #ca8a04;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.crop-item small {
+  color: #6b7280;
+
+  font-size: 12px;
+}
+
+.crop-item button {
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+
+  color: #dc2626;
+
+  padding: 7px 12px;
+
+  border-radius: 7px;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.crop-item button:hover {
+  background: #fee2e2;
+}
+
+/* =====================================================
+   GOVERNMENT STATUS
+   ===================================================== */
+
+.government-status-card {
+  border-top: 4px solid #0f766e;
+}
+
+.verification-status-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+
+  margin-bottom: 25px;
+}
+
+.status-option {
+  position: relative;
+
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  padding: 16px;
+
+  background: #ffffff;
+
+  border: 1px solid #d1d5db;
+  border-radius: 11px;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.status-option:hover {
+  border-color: #86efac;
+  background: #f8fff9;
+}
+
+.status-option.selected {
+  border-color: #22c55e;
+  background: #f0fdf4;
+}
+
+.status-option.selected.verified {
+  border-color: #16a34a;
+  background: #f0fdf4;
+}
+
+.status-option.selected.rejected {
+  border-color: #ef4444;
+  background: #fef2f2;
+}
+
+.status-option input {
+  position: absolute;
+  opacity: 0;
+}
+
+.status-option > span {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.status-option div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.status-option strong {
+  color: #374151;
+
+  font-size: 14px;
+}
+
+.status-option small {
+  color: #6b7280;
+
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* =====================================================
+   SAVE BUTTON
+   ===================================================== */
+
+.save-verification-button {
+  width: 100%;
+
+  min-height: 54px;
+
+  margin-top: 5px;
+
+  border: none;
+  border-radius: 11px;
+
+  background: #15803d;
+  color: white;
+
+  font-family: inherit;
+
+  font-size: 15px;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 6px 16px rgba(21, 128, 61, 0.2);
+
+  transition: 0.2s ease;
+}
+
+.save-verification-button:hover {
+  background: #166534;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 8px 20px rgba(21, 128, 61, 0.25);
+}
+
+.save-verification-button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* =====================================================
+   LOADING
+   ===================================================== */
+
+.verification-loading {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f4f8f5;
+}
+
+.verification-loading h2 {
+  color: #166534;
+
+  font-size: 22px;
+}
+
+/* =====================================================
+   TABLET
+   ===================================================== */
+
+@media (max-width: 850px) {
+  .verification-navbar {
+    padding: 0 4%;
+  }
+
+  .verification-nav-links {
+    gap: 15px;
+  }
+
+  .verification-nav-links a {
+    font-size: 13px;
+  }
+
+  .verification-header h1 {
+    font-size: 32px;
+  }
+
+  .crop-input-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .crop-input-row button {
+    width: 100%;
+  }
+}
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 650px) {
+  .verification-navbar {
+    min-height: auto;
+
+    padding: 15px 5%;
+
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .verification-logo {
+    font-size: 22px;
+  }
+
+  .verification-nav-links {
+    width: 100%;
+
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 10px 16px;
+  }
+
+  .verification-nav-links button {
+    padding: 8px 14px;
+  }
+
+  .verification-header {
+    padding: 40px 18px 35px;
+  }
+
+  .verification-header h1 {
+    font-size: 27px;
+    line-height: 1.2;
+  }
+
+  .verification-header p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .verification-container {
+    width: 94%;
+    margin-top: 22px;
+  }
+
+  .verification-card {
+    padding: 20px 16px;
+    border-radius: 13px;
+  }
+
+  .verification-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .verification-card-heading {
+    gap: 11px;
+  }
+
+  .verification-card-heading > span {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+
+  .verification-card-heading h2 {
+    font-size: 18px;
+  }
+
+  .verification-card-heading p {
+    line-height: 1.5;
+  }
+
+  .verification-status-options {
+    grid-template-columns: 1fr;
+  }
+
+  .crop-input-row {
+    grid-template-columns: 1fr;
+  }
+
+  .crop-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .crop-item button {
+    width: 100%;
+  }
+
+  .save-verification-button {
+    min-height: 52px;
+  }
+}
+
+/* =====================================================
+   SMALL MOBILE
+   ===================================================== */
+
+@media (max-width: 400px) {
+  .verification-nav-links {
+    gap: 8px 12px;
+  }
+
+  .verification-nav-links a {
+    font-size: 12px;
+  }
+
+  .verification-nav-links button {
+    font-size: 12px;
+    padding: 7px 11px;
+  }
+
+  .verification-header h1 {
+    font-size: 24px;
+  }
+
+  .verification-notice {
+    padding: 15px;
+  }
+
+  .verification-card {
+    padding: 17px 13px;
+  }
+
+  .verification-field input,
+  .verification-field textarea {
+    font-size: 13px;
+  }
+
+  .status-option {
+    padding: 13px;
+  }
+}
