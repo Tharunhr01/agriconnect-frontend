@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "./FarmerOrders.css";
 
-const API_URL = "http://localhost:5000";
+import { API_URL } from "../config";
 
 function FarmerOrders() {
   const navigate = useNavigate();

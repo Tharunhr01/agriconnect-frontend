@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "./FarmerDashboard.css";
 
-const API_URL = "http://localhost:5000";
+import { API_URL } from "../config";
 
 function FarmerDashboard() {
   const navigate = useNavigate();
@@ -118,7 +118,11 @@ function FarmerDashboard() {
   const getImageUrl = (image) => {
     if (!image) return "";
 
-    if (image.startsWith("http://") || image.startsWith("https://")) {
+    if (
+      image.startsWith("http://") ||
+      image.startsWith("https://") ||
+      image.startsWith("data:image")
+    ) {
       return image;
     }
 

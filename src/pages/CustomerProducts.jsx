@@ -6,7 +6,7 @@ import React, {
 import { Link, useNavigate } from "react-router-dom";
 import "./CustomerProducts.css";
 
-const API_URL = "http://localhost:5000";
+import { API_URL } from "../config";
 
 function CustomerProducts() {
   const navigate = useNavigate();
@@ -276,6 +276,9 @@ function CustomerProducts() {
       ) ||
       image.startsWith(
         "https://"
+      ) ||
+      image.startsWith(
+        "data:image"
       )
     ) {
       return image;

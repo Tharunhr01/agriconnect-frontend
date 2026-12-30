@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "./Cart.css";
 
-const API_URL = "http://localhost:5000";
+import { API_URL } from "../config";
 
 function Cart() {
   const navigate = useNavigate();
@@ -34,7 +34,8 @@ function Cart() {
     // Already a complete URL
     if (
       image.startsWith("http://") ||
-      image.startsWith("https://")
+      image.startsWith("https://") ||
+      image.startsWith("data:image")
     ) {
       return image;
     }
